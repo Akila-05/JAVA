@@ -1,0 +1,290 @@
+2026.01.24 17:06:15 INFO  Started: Metals version 1.6.4 in folders 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA' for client Visual Studio Code 1.108.1.
+2026.01.24 17:06:18 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.24 17:06:19 WARN  no build tool detected in workspace 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.24 17:06:19 WARN  Build server is not auto-connectable.
+2026.01.24 17:06:19 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\RiverEcosystem.java
+2026.01.24 17:06:20 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/RiverEcosystem.java. Output:
+
+Jan 24, 2026 5:07:30 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.01.24 17:11:01 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java
+2026.01.24 17:11:01 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java. Using fallback presentation compiler.
+2026.01.24 17:11:02 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/Palindrome.java. Output:
+
+2026.01.24 17:11:03 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java. Using fallback presentation compiler.
+2026.01.24 17:11:03 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java. Using fallback presentation compiler.
+2026.01.24 17:11:05 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java
+2026.01.24 17:11:05 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java. Using fallback presentation compiler.
+2026.01.24 17:11:05 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java. Using fallback presentation compiler.
+2026.01.24 17:11:05 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\Palindrome.java. Using fallback presentation compiler.
+Jan 24, 2026 5:11:06 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "metals/didFocusTextDocument",
+  "params": [
+    "class:/c%3A/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/PredatoryCreditCard.class"
+  ]
+}
+java.nio.file.FileSystemNotFoundException: Provider "class" not installed
+	at java.base/java.nio.file.Path.of(Path.java:210)
+	at java.base/java.nio.file.Paths.get(Paths.java:95)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:149)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:209)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:778)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:775)
+	at scala.meta.internal.metals.WorkspaceLspService.didFocus(WorkspaceLspService.scala:789)
+	at scala.meta.metals.lsp.DelegatingScalaService.didFocus(DelegatingScalaService.scala:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+2026.01.24 17:12:33 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java
+2026.01.24 17:12:33 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:12:33 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:12:33 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java
+2026.01.24 17:12:33 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:14:48 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CharFrequencyConsole.java
+2026.01.24 17:14:48 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CharFrequencyConsole.java. Using fallback presentation compiler.
+2026.01.24 17:14:49 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CharFrequencyConsole.java. Using fallback presentation compiler.
+2026.01.24 17:14:49 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/CharFrequencyConsole.java. Output:
+
+2026.01.24 17:14:48 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CharFrequencyConsole.java. Using fallback presentation compiler.
+2026.01.24 17:14:50 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CharFrequencyConsole.java. Using fallback presentation compiler.
+2026.01.24 17:14:50 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CharFrequencyConsole.java. Using fallback presentation compiler.
+2026.01.24 17:14:51 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CharFrequencyConsole.java. Using fallback presentation compiler.
+2026.01.24 17:14:51 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CreditCard.java
+2026.01.24 17:14:51 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CreditCard.java. Using fallback presentation compiler.
+2026.01.24 17:14:52 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CreditCard.java. Using fallback presentation compiler.
+2026.01.24 17:14:52 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/CreditCard.java. Output:
+
+2026.01.24 17:14:52 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CreditCard.java. Using fallback presentation compiler.
+2026.01.24 17:14:53 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\CreditCard.java. Using fallback presentation compiler.
+2026.01.24 17:14:53 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java
+2026.01.24 17:14:53 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:14:53 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:14:53 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/Account.java. Output:
+
+2026.01.24 17:14:53 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:14:54 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+Jan 24, 2026 5:14:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "metals/didFocusTextDocument",
+  "params": [
+    "class:/c%3A/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/PredatoryCreditCard.class"
+  ]
+}
+java.nio.file.FileSystemNotFoundException: Provider "class" not installed
+	at java.base/java.nio.file.Path.of(Path.java:210)
+	at java.base/java.nio.file.Paths.get(Paths.java:95)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:149)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:209)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:778)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:775)
+	at scala.meta.internal.metals.WorkspaceLspService.didFocus(WorkspaceLspService.scala:789)
+	at scala.meta.metals.lsp.DelegatingScalaService.didFocus(DelegatingScalaService.scala:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+Jan 24, 2026 5:14:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "metals/didFocusTextDocument",
+  "params": [
+    "class:/c%3A/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/Animal.class"
+  ]
+}
+java.nio.file.FileSystemNotFoundException: Provider "class" not installed
+	at java.base/java.nio.file.Path.of(Path.java:210)
+	at java.base/java.nio.file.Paths.get(Paths.java:95)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionURIMtags.toAbsolutePath(MtagsEnrichments.scala:149)
+	at scala.meta.internal.mtags.MtagsEnrichments$XtensionStringMtags.toAbsolutePath(MtagsEnrichments.scala:209)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:778)
+	at scala.meta.internal.metals.MetalsEnrichments$XtensionString.toAbsolutePath(MetalsEnrichments.scala:775)
+	at scala.meta.internal.metals.WorkspaceLspService.didFocus(WorkspaceLspService.scala:789)
+	at scala.meta.metals.lsp.DelegatingScalaService.didFocus(DelegatingScalaService.scala:42)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:231)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:185)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:114)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1095)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:619)
+	at java.base/java.lang.Thread.run(Thread.java:1447)
+
+2026.01.24 17:14:56 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\AP.java
+2026.01.24 17:14:56 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\AP.java. Using fallback presentation compiler.
+2026.01.24 17:14:56 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\AP.java. Using fallback presentation compiler.
+2026.01.24 17:14:56 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/AP.java. Output:
+
+2026.01.24 17:14:56 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\AP.java. Using fallback presentation compiler.
+2026.01.24 17:15:00 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\AP.java. Using fallback presentation compiler.
+2026.01.24 17:15:00 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java
+2026.01.24 17:15:00 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:15:00 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/Account.java. Output:
+
+2026.01.24 17:15:01 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:15:00 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:15:17 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:15:17 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java
+2026.01.24 17:15:17 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:15:17 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:15:29 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:15:29 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:15:29 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:15:29 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:15:29 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:15:29 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:15:56 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:16:02 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\Account.java. Using fallback presentation compiler.
+2026.01.24 17:16:03 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java
+2026.01.24 17:16:02 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:03 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:03 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:03 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:04 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:07 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:07 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:08 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:08 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:09 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:09 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:09 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:09 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:13 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:15 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:15 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:15 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:16 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:16 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:16 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:16 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:17 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:17 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:16 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:16 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:17 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:17 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:18 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:18 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:19 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:19 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:19 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:19 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:20 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:20 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:20 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+Jan 24, 2026 5:16:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 129
+Jan 24, 2026 5:16:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 128
+2026.01.24 17:16:20 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:21 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:21 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:20 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:21 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:21 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:21 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+Jan 24, 2026 5:16:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 150
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:23 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:23 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:24 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:26 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:26 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.24 17:16:27 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:30 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:36 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java
+2026.01.24 17:16:36 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:16:49 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.24 17:18:48 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+Jan 24, 2026 5:22:36 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.01.26 16:14:49 INFO  Started: Metals version 1.6.5 in folders 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA' for client Visual Studio Code 1.108.2.
+2026.01.26 16:14:49 INFO  Memory monitor started
+2026.01.26 16:14:57 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.26 16:14:58 WARN  no build tool detected in workspace 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.26 16:14:58 WARN  Build server is not auto-connectable.
+2026.01.26 16:14:59 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java
+2026.01.26 16:15:01 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/SumOfRowsMatrix.java. Output:
+
+2026.01.26 16:48:09 INFO  Started: Metals version 1.6.5 in folders 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA' for client Visual Studio Code 1.108.2.
+2026.01.26 16:48:09 INFO  Memory monitor started
+2026.01.26 16:48:15 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.26 16:48:16 WARN  no build tool detected in workspace 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.26 16:48:17 WARN  Build server is not auto-connectable.
+2026.01.26 16:48:17 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\SumOfRowsMatrix.java
+2026.01.26 16:48:19 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/SumOfRowsMatrix.java. Output:
+
+2026.01.26 17:31:28 INFO  Shutting down server
+2026.01.26 17:31:28 INFO  Memory monitor stopped
+2026.01.26 17:31:28 INFO  shutting down Metals
+2026.01.26 17:31:28 INFO  Exiting server
+2026.01.30 12:41:21 INFO  Started: Metals version 1.6.5 in folders 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA' for client Visual Studio Code 1.108.2.
+2026.01.30 12:41:22 INFO  time: initialize in 0.39s
+2026.01.30 12:41:23 INFO  Memory monitor started
+2026.01.30 12:41:35 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.01.30 12:41:38 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.30 12:41:40 WARN  no build tool detected in workspace 'C:\Users\Akilaandeswari K\Desktop\DEV_JAVA'. The most common cause for this problem is that the editor was opened in the wrong working directory, for example if you use sbt then the workspace directory should contain build.sbt. 
+2026.01.30 12:41:40 WARN  Build server is not auto-connectable.
+2026.01.30 12:41:40 WARN  no build target for: C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java
+2026.01.30 12:41:42 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.30 12:41:46 INFO  no build target found for C:\Users\Akilaandeswari K\Desktop\DEV_JAVA\src\SumOfRowsMatrix.java. Using fallback presentation compiler.
+2026.01.30 12:41:47 WARN  Running javac-semanticdb failed for file:///C:/Users/Akilaandeswari%20K/Desktop/DEV_JAVA/src/SumOfRowsMatrix.java. Output:
+
+2026.01.30 12:41:48 INFO  time: code lens generation in 5.82s
