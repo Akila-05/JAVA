@@ -96,6 +96,7 @@ public class RiverEcosystem {
         }
         System.out.println();
     }
+    
     public static void main(String[] args) throws InterruptedException {
         RiverEcosystem ecosystem = new RiverEcosystem(20);
 
